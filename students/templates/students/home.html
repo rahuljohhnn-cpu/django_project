@@ -1,0 +1,20 @@
+{% extends 'students/base.html' %}
+{% block title %}Home - Tuition Centre{% endblock %}
+
+{% block content %}
+    <!-- a) Heading -->
+    <h1>Tuition Centre Student Record System</h1>
+
+    <!-- b) Welcome paragraph -->
+    <p class="welcome">
+        Welcome! This application helps a tuition centre keep the records of its
+        students. You can add a new student, view all students, edit a student's
+        details and delete a student, all in one simple place.
+    </p>
+
+    <!-- c) Two links styled as buttons -->
+    <div class="buttons">
+        <a href="{% url 'add_student' %}" class="btn">Add Student</a>
+        <a href="{% url 'student_list' %}" class="btn btn-secondary">View Students</a>
+    </div>
+{% endblock %}

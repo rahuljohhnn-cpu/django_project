@@ -1,0 +1,32 @@
+{% extends 'students/base.html' %}
+{% load static %}
+{% block title %}Add Student{% endblock %}
+
+{% block content %}
+    <h1>Add Student</h1>
+
+    <form method="post" id="studentForm" class="card" novalidate>
+        {% csrf_token %}
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject">
+
+        <label for="batch_time">Batch Time</label>
+        <input type="text" id="batch_time" name="batch_time" placeholder="e.g. 5:00 PM - 6:00 PM">
+
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone">
+
+        <p id="errorMsg" class="error"></p>
+
+        <button type="submit" class="btn">Save Student</button>
+        <a href="{% url 'home' %}" class="btn btn-secondary">Back to Home</a>
+    </form>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{% static 'js/validation.js' %}"></script>
+{% endblock %}

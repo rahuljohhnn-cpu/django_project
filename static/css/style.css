@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 { color: #1d4ed8; text-align: center; }
+
+.welcome {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 20px auto 30px;
+}
+
+.buttons { text-align: center; margin: 20px 0; }
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    margin: 5px;
+    background: #1d4ed8;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn:hover { background: #1e40af; }
+.btn-secondary { background: #475569; }
+.btn-secondary:hover { background: #334155; }
+
+.card {
+    background: #fff;
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card label { display: block; margin: 12px 0 5px; font-weight: bold; }
+.card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.card input.invalid { border-color: #dc2626; background: #fef2f2; }
+.card .btn { margin-top: 15px; }
+.error { color: #dc2626; min-height: 20px; margin: 10px 0 0; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+th, td { padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+th { background: #1d4ed8; color: #fff; }
+tr:hover td { background: #f8fafc; }
+.empty { text-align: center; color: #64748b; }
+.link-edit { color: #16a34a; font-weight: bold; text-decoration: none; margin-right: 10px; }
+.link-delete { color: #dc2626; font-weight: bold; text-decoration: none; }
+
+footer {
+    background: #1e293b;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,32 @@
+{% extends 'students/base.html' %}
+{% load static %}
+{% block title %}Edit Student{% endblock %}
+
+{% block content %}
+    <h1>Edit Student</h1>
+
+    <form method="post" id="studentForm" class="card" novalidate>
+        {% csrf_token %}
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" value="{{ student.name }}">
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" value="{{ student.subject }}">
+
+        <label for="batch_time">Batch Time</label>
+        <input type="text" id="batch_time" name="batch_time" value="{{ student.batch_time }}">
+
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone" value="{{ student.phone }}">
+
+        <p id="errorMsg" class="error"></p>
+
+        <button type="submit" class="btn">Update Student</button>
+        <a href="{% url 'student_list' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{% static 'js/validation.js' %}"></script>
+{% endblock %}
