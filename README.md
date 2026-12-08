@@ -1,8 +1,9 @@
 # Tuition Centre Student Record System
 
-**Name:** RAHUL JOHN  **Register Number:** CCE25CSBS048
-**Organisation:** Ziuke Infotech (OPC) Private Limited
-Django project `tuitionproject` with app `students` (CRUD for students).
+**Name:** RAHUL JOHN  
+**Register Number:** CCE25CSBS048  
+**Organisation:** Ziuke Infotech (OPC) Private Limited  
+Django project `tuitionproject` with app `students` (CRUD for students).  
 
 ## How to run (beginner steps)
 
